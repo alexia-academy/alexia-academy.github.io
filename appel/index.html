@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réserver un appel avec Alex</title>
+<meta name="description" content="Un projet, une idée ? Réserve un appel de 30 minutes avec Alex.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070712">
+<link rel="icon" href="C:/Program Files/Git/lien/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}a{color:inherit}
+body{font-family:'Space Grotesk',sans-serif;background:#070712;color:#f1f0ff;-webkit-font-smoothing:antialiased;min-height:100vh;
+ background-image:radial-gradient(70% 45% at 85% 0%,rgba(59,109,255,.22),transparent 70%),radial-gradient(60% 40% at 0% 30%,rgba(193,61,255,.14),transparent 70%)}
+.page{max-width:460px;margin:0 auto;padding:22px 22px 40px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#9c9ab8;text-decoration:none}
+.top{display:flex;align-items:center;gap:14px;margin-top:18px}
+.ava{width:64px;height:64px;border-radius:50%;object-fit:cover;padding:2px;background:linear-gradient(135deg,#3b6dff,#c13dff)}
+h1{font-size:25px;line-height:1.15;letter-spacing:-.02em}
+.sub{margin-top:14px;font-size:16px;line-height:1.5;color:#d6d4ee}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.meta span{font-size:13px;color:#c9c6ea;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}
+h2{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8d8aa8;margin:26px 0 10px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 64px;padding:10px 0;border-radius:14px;text-align:center;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);color:#f1f0ff;font:inherit;cursor:pointer}
+.day small{display:block;font-size:11px;color:#9c9ab8;text-transform:uppercase;letter-spacing:.06em}.day b{display:block;font-size:20px;margin:2px 0}
+.day.on{background:linear-gradient(135deg,#3b6dff,#8b3dff);border-color:transparent}.day.on small{color:#e6e0ff}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{padding:11px 0;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#f1f0ff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.slot:hover{border-color:rgba(255,255,255,.35)}
+.slot.on{background:#f1f0ff;color:#0b0a1a;border-color:#f1f0ff}
+.slot:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.tz{margin-top:8px;font-size:12px;color:#77749a}
+form{display:none;margin-top:4px}form.on{display:block}
+label{display:block;font-size:13px;color:#b9b6d8;margin:14px 0 6px}
+input,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#fff;font:inherit;font-size:16px}
+input:focus,textarea:focus{outline:none;border-color:#8b7dff}
+textarea{min-height:96px;resize:vertical}
+.ok{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:13px;line-height:1.45;color:#a9a6c8}
+.ok input{width:18px;height:18px;flex:0 0 18px;margin-top:1px;accent-color:#8b3dff}
+.ok a{color:#c9b8ff}
+.go{width:100%;margin-top:18px;padding:16px;border:0;border-radius:16px;background:linear-gradient(100deg,#3b6dff,#8b3dff 60%,#c13dff);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 16px 34px -18px rgba(139,61,255,.9)}
+.go:disabled{opacity:.55;cursor:wait}
+.recap{margin-top:16px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:14px;color:#d6d4ee}
+.err{margin-top:12px;font-size:14px;color:#ff8a9a;min-height:1em}
+.done{display:none;text-align:center;margin-top:40px}.done.on{display:block}
+.done .ck{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#2ee6c8,#3b6dff)}
+.done .ck svg{width:30px;height:30px}
+.done h1{margin-top:18px}.done p{margin-top:10px;color:#d6d4ee;line-height:1.5}
+.done a{display:inline-block;margin-top:22px;padding:13px 20px;border-radius:14px;border:1px solid rgba(255,255,255,.15);text-decoration:none}
+.empty{font-size:14px;color:#9c9ab8}
+</style>
+</head>
+<body>
+<main class="page">
+ <div id="flow">
+  <a class="back" href="/lien/">&larr; Retour</a>
+  <div class="top"><img class="ava" src="C:/Program Files/Git/lien/img/profil.jpg" alt="Alex" width="64" height="64"><h1>Réserve ton appel avec moi</h1></div>
+  <p class="sub">Tu veux discuter d'un projet ou d'une idée ? Choisis ton créneau, je t'appelle personnellement.</p>
+  <div class="meta"><span>30 minutes</span><span>Par téléphone</span><span>À partir de demain</span></div>
+  <h2>1. Choisis le jour</h2>
+  <div class="days" id="days"></div>
+  <h2>2. Choisis l'heure</h2>
+  <div class="slots" id="slots"></div>
+  <p class="tz">Heures de Paris / Andorre.</p>
+  <form id="f" novalidate>
+   <h2>3. Tes infos</h2>
+   <div class="recap" id="recap"></div>
+   <label for="prenom">Prénom</label><input id="prenom" autocomplete="given-name" maxlength="60" required>
+   <label for="tel">Numéro de téléphone</label><input id="tel" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" required>
+   <label for="insta">Ton Instagram (facultatif)</label><input id="insta" maxlength="40" placeholder="@toncompte">
+   <label for="sujet">De quoi veux-tu parler ?</label><textarea id="sujet" maxlength="600" placeholder="Ton projet, ton idée, où tu en es..."></textarea>
+   <label class="ok"><input type="checkbox" id="rgpd" required><span>J'accepte que mes infos (téléphone, adresse IP, pays) servent uniquement à organiser cet appel et à éviter les abus. <a href="/confidentialite.html" target="_blank" rel="noopener">En savoir plus</a></span></label>
+   <button class="go" id="go" type="submit">Réserver mon appel</button>
+   <p class="err" id="err" role="alert"></p>
+  </form>
+ </div>
+ <div class="done" id="done">
+  <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h1>C'est réservé</h1>
+  <p id="doneTxt"></p>
+  <a href="/lien/">Retour</a>
+ </div>
+</main>
+<script>
+(function(){
+var SUPA='https://pcxwrktmspkeumwyqlji.supabase.co',KEY='sb_publishable_7x5l6JvUSfXUVvgmrz4G5A_YdZMUfRn',TZ='Europe/Andorra';
+var JOURS=['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'],JL=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+var src=new URLSearchParams(location.search).get('utm_source')||new URLSearchParams(location.search).get('s')||'direct';
+var pris={},selDay=null,sel=null;
+function pad(n){return (n<10?'0':'')+n}
+function partsAt(ms){var f=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms)),o={};f.forEach(function(p){o[p.type]=+p.value});return o}
+// instant UTC (ms) correspondant à une heure locale d'Andorre
+function utcOf(y,m,d,h,mi){var g=Date.UTC(y,m-1,d,h,mi);for(var i=0;i<2;i++){var p=partsAt(g),seen=Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute);g+=Date.UTC(y,m-1,d,h,mi)-seen}return g}
+function hoursFor(dow){var a=[];if(dow>=1&&dow<=5){for(var h=14;h<20;h++){a.push([h,0],[h,30])}}else if(dow===0){a.push([20,0],[20,30],[21,0],[21,30])}return a}
+function days(){var t=partsAt(Date.now()),out=[];for(var i=1;i<=21;i++){var d=new Date(Date.UTC(t.year,t.month-1,t.day+i)),dow=d.getUTCDay();if(hoursFor(dow).length)out.push({y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),dow:dow})}return out}
+var D=days(),$=function(i){return document.getElementById(i)};
+function label(ms){var p=partsAt(ms),dow=new Date(Date.UTC(p.year,p.month-1,p.day)).getUTCDay();return JL[dow]+' '+p.day+' '+MOIS[p.month-1]+' à '+p.hour+' h '+pad(p.minute)}
+function drawDays(){$('days').innerHTML=D.map(function(x,i){return '<button type="button" class="day'+(selDay===i?' on':'')+'" data-i="'+i+'"><small>'+JOURS[x.dow]+'</small><b>'+x.d+'</b><small>'+MOIS[x.m-1].slice(0,4)+'</small></button>'}).join('')}
+function drawSlots(){if(selDay===null){$('slots').innerHTML='<p class="empty">Choisis d\'abord un jour.</p>';return}var x=D[selDay];
+ $('slots').innerHTML=hoursFor(x.dow).map(function(h){var ms=utcOf(x.y,x.m,x.d,h[0],h[1]),busy=!!pris[ms];return '<button type="button" class="slot'+(sel===ms?' on':'')+'" data-ms="'+ms+'"'+(busy?' disabled aria-label="déjà pris"':'')+'>'+h[0]+':'+pad(h[1])+'</button>'}).join('')}
+function pick(){$('f').classList.toggle('on',!!sel);if(sel)$('recap').textContent='Appel le '+label(sel)+' (30 min)'}
+$('days').addEventListener('click',function(e){var b=e.target.closest('.day');if(!b)return;selDay=+b.dataset.i;sel=null;drawDays();drawSlots();pick()});
+$('slots').addEventListener('click',function(e){var b=e.target.closest('.slot');if(!b||b.disabled)return;sel=+b.dataset.ms;drawSlots();pick();$('f').scrollIntoView({behavior:'smooth',block:'start'})});
+function rpc(n,body){return fetch(SUPA+'/rest/v1/rpc/'+n,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){return r.json()})}
+function loadPris(){return rpc('lf_appel_pris').then(function(a){pris={};(a||[]).forEach(function(s){pris[Date.parse(s)]=1});drawSlots()}).catch(function(){})}
+var MSG={prenom:'Indique ton prénom.',telephone:'Ton numéro de téléphone semble incomplet.',creneau:'Ce créneau n\'est plus disponible, choisis-en un autre.',pris:'Quelqu\'un vient de prendre ce créneau, choisis-en un autre.',limite:'Tu as déjà fait une demande aujourd\'hui. Je reviens vers toi très vite.'};
+$('f').addEventListener('submit',function(e){e.preventDefault();var err=$('err');err.textContent='';
+ var pr=$('prenom').value.trim(),tel=$('tel').value.trim();
+ if(pr.length<2){err.textContent=MSG.prenom;return}if(tel.replace(/\D/g,'').length<8){err.textContent=MSG.telephone;return}
+ if(!$('rgpd').checked){err.textContent='Coche la case pour accepter.';return}
+ $('go').disabled=true;$('go').textContent='Envoi...';
+ rpc('lf_appel_demander',{creneau:new Date(sel).toISOString(),prenom:pr,telephone:tel,instagram:$('insta').value.trim(),sujet:$('sujet').value.trim(),source:src,fuseau:(Intl.DateTimeFormat().resolvedOptions().timeZone||'')})
+ .then(function(r){if(r&&r.ok){$('flow').style.display='none';$('done').classList.add('on');$('doneTxt').textContent='Merci '+pr+' ! Je t\'appelle le '+label(sel)+' au '+tel+'.';scrollTo(0,0);return}
+  err.textContent=MSG[r&&r.err]||'Petit souci, réessaie dans un instant.';if(r&&(r.err==='pris'||r.err==='creneau')){sel=null;pick();loadPris()}})
+ .catch(function(){err.textContent='Pas de connexion, réessaie dans un instant.'})
+ .then(function(){$('go').disabled=false;$('go').textContent='Réserver mon appel'})});
+selDay=0;drawDays();drawSlots();loadPris();
+})();
+</script>
+</body>
+</html>
