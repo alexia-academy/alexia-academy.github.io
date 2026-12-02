@@ -12,8 +12,10 @@ if(!src&&ref){var m={'instagram':'instagram','tiktok':'tiktok','youtube':'youtub
 src=src||'direct';
 var vid='';try{vid=localStorage.getItem('lf_v');if(!vid){vid=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,'').slice(0,20);localStorage.setItem('lf_v',vid)}}catch(e){}
 var page=p.filter(Boolean).join('/')||'accueil';
+var ua=navigator.userAgent||'',tact=(navigator.maxTouchPoints||0)>1,W=window.innerWidth||0,H=window.innerHeight||0,SW=Math.min(screen.width||W,screen.height||H);
+var genre=/iPad|Tablet/.test(ua)||(/Android/.test(ua)&&!/Mobile/.test(ua))||(/Macintosh/.test(ua)&&tact)?'tablette':/iPhone|iPod|Android|Mobi/.test(ua)?'telephone':(tact&&SW>=600&&SW<1100&&!/Windows/.test(ua)?'tablette':'ordinateur');
 function send(type,cible){try{return fetch(URL_,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',apikey:KEY,Authorization:'Bearer '+KEY},
- body:JSON.stringify({type:type,source:src,cible:cible||'',visiteur:vid,page:page,ref:ref.indexOf('alexia-academy')>-1?'':ref})}).catch(function(){})}catch(e){return Promise.resolve()}}
+ body:JSON.stringify({type:type,source:src,cible:cible||'',visiteur:vid,page:page,ref:ref.indexOf('alexia-academy')>-1?'':ref,genre:genre,largeur:W||null,hauteur:H||null})}).catch(function(){})}catch(e){return Promise.resolve()}}
 var dejaVu=false;try{var cle='lf_vu_'+page;if(sessionStorage.getItem(cle))dejaVu=true;else sessionStorage.setItem(cle,'1')}catch(e){}
 if(!dejaVu)send('visite');
 var NOM={ig:'instagram',tt:'tiktok',yt:'youtube',th:'threads'};
