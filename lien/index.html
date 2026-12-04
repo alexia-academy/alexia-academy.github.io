@@ -8,14 +8,17 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location=window.self.location}catch(e){}}</script>
 
+<link rel="preload" as="image" href="/lien/img/studio-tel.jpg" media="(max-width:999px)">
+<link rel="preload" as="image" href="/lien/img/studio-pc.jpg" media="(min-width:1000px)">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Alex · L'IA au service du business</title>
-<meta name="description" content="Alex · artisan électricien devenu passionné d'IA. Apprends une compétence IA ou utilise mes outils.">
-<meta property="og:title" content="Alex · L'IA au service du business">
-<meta property="og:image" content="https://alexia-academy.github.io/lien/img/profil.jpg">
+<title>Alex · Le vrai projet, c'est toi</title>
+<meta name="description" content="Alex · Élévation, mentorat privé (psychologie et mindset), compétences IA et guides offerts.">
+<meta property="og:title" content="Alex · Le vrai projet, c'est toi">
+<meta property="og:image" content="https://alexia-academy.github.io/lien/img/studio.jpg">
 <link rel="icon" href="/lien/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}a{color:inherit;text-decoration:none}img{display:block}
 
@@ -85,6 +88,18 @@ h1{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1}
 @keyframes up{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}}
 
+.elev{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;margin-bottom:10px;padding:16px 18px;border-radius:16px;color:#f6e7bd;
+ background:linear-gradient(115deg,#1c160a,#0e0b06 55%,#221a0a) padding-box,linear-gradient(120deg,#8a6a24,#f7e3a1 30%,#b8913a 55%,#fff1c2 78%,#8a6a24) border-box;border:1.5px solid transparent;
+ box-shadow:0 16px 34px -18px rgba(224,184,90,.85);transition:transform .2s}
+.elev:hover{transform:translateY(-2px)}
+.elev::after{content:"";position:absolute;top:0;bottom:0;width:70px;left:-90px;background:linear-gradient(100deg,transparent,rgba(255,236,170,.22),transparent);animation:eclat 5.5s ease-in-out infinite}
+@keyframes eclat{0%,62%{left:-90px}100%{left:115%}}
+.elev .ei{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#241a05;background:linear-gradient(135deg,#fff0bd,#d9ae4c 55%,#9c7626)}
+.elev .ei svg{width:21px;height:21px}.elev .t{flex:1}.elev b{display:block;font-size:16px;font-weight:700}.elev small{display:block;font-size:13px;margin-top:1px;color:#c9b27a}
+.elev>svg{width:20px;height:20px;flex:0 0 20px}
+@media(min-width:1000px){.elev{padding:18px 22px}.elev b{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.elev::after{display:none}}
+
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
 .tags span{font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:99px;color:#e4defc;background:rgba(139,61,255,.14);border:1px solid rgba(139,61,255,.32)}
 @media(min-width:1000px){.tags{max-width:480px;margin-top:20px}.tags span{font-size:13.5px;padding:6px 13px}}
@@ -130,21 +145,216 @@ a:focus-visible{outline:2px solid #8b7dff;outline-offset:3px}
 @media(min-width:1000px) and (max-height:760px){.page{padding-top:40px;padding-bottom:28px}.ava{width:140px;height:140px}h1{font-size:46px}}
 @media(prefers-reduced-motion:reduce){.bg i{animation:none!important}}
 
+
+/* ===== V2 : fond sobre, une lumière derrière la photo, lueur dorée sur Élévation ===== */
+.bg{display:none}
+body{min-height:100vh;background:#070608;background-repeat:no-repeat;background-image:radial-gradient(90% 45% at 50% -5%,rgba(150,120,200,.13),transparent 70%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.colg .top{position:relative;isolation:isolate}
+.colg .top::before{content:"";position:absolute;z-index:-1;width:380px;height:380px;left:-138px;top:-138px;border-radius:50%;
+ background:radial-gradient(circle,rgba(255,226,170,.17),rgba(160,120,210,.08) 42%,transparent 70%)}
+.ava{background:linear-gradient(140deg,#fff3cf,#8d7aa8 55%,#2a2433)}
+.tags span{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.11);color:#d9d5e2}
+.quote{background:rgba(255,255,255,.025);border-color:rgba(255,255,255,.07)}
+.quote i{background:linear-gradient(90deg,#f6e3ac,#d4aa50);-webkit-background-clip:text;background-clip:text}
+.elev{box-shadow:0 0 0 1px rgba(232,196,104,.12),0 0 46px -6px rgba(224,178,70,.55);margin-bottom:18px}
+.main{box-shadow:0 12px 28px -20px rgba(139,61,255,.7)}
+.gift{background:linear-gradient(#0d0c11,#0d0c11) padding-box,linear-gradient(100deg,rgba(46,230,200,.55),rgba(59,109,255,.4)) border-box}
+.gift:hover{box-shadow:none}
+@media(min-width:700px){
+ body{background-image:radial-gradient(60% 55% at 22% 18%,rgba(150,120,200,.12),transparent 70%),radial-gradient(45% 45% at 82% 78%,rgba(212,170,80,.07),transparent 70%)}
+ .page{background:linear-gradient(160deg,rgba(24,21,30,.78),rgba(11,10,14,.82));border-color:rgba(255,255,255,.075);box-shadow:0 50px 100px -50px #000}
+}
+@media(min-width:1000px){
+ .colg .top::before{width:470px;height:470px;left:-147px;top:-147px}
+ .ava{box-shadow:0 0 0 8px rgba(255,236,190,.045),0 30px 60px -24px rgba(0,0,0,.9)}
+ .cold{background:rgba(255,255,255,.022);border-color:rgba(255,255,255,.065)}
+}
+
+/* ===== V3 : grande photo néon ===== */
+.page{padding-top:0}
+.hero{position:relative;margin:0 -22px;height:min(112vw,500px);overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;
+ -webkit-mask-image:linear-gradient(#000 62%,transparent 99%);mask-image:linear-gradient(#000 62%,transparent 99%)}
+.hero h1{position:absolute;left:22px;bottom:6px;font-size:52px;letter-spacing:-.03em;text-shadow:0 6px 30px #000}
+.tags{margin-top:12px}
+@media(min-width:700px){
+ .page{padding:0 40px 30px;overflow:hidden}
+ .hero{margin:0 -40px;height:620px}.hero h1{left:40px}
+}
+@media(min-width:1000px){
+ .page{max-width:1120px;padding:0;grid-template-columns:1fr 1fr;column-gap:0;align-items:stretch}
+ .hero{margin:0;height:auto;min-height:720px}
+ .hero img{position:absolute;inset:0;object-position:50% 20%;
+  -webkit-mask-image:linear-gradient(90deg,#000 72%,transparent),linear-gradient(#000 68%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,#000 72%,transparent),linear-gradient(#000 68%,transparent);mask-composite:intersect}
+ .hero h1{left:44px;bottom:30px;font-size:72px}
+ .corps{display:flex;flex-direction:column;justify-content:center;padding:36px 48px 24px 24px}
+ .colg .tags{margin-top:0;max-width:none}.colg .ico{max-width:none;margin-top:16px}
+ .colg .story{font-size:17px;margin-top:16px;max-width:none}.colg .quote{font-size:20px;margin:14px 0 18px;max-width:none}
+ .cold{padding:0;background:none;border:0}.cold .lab{display:none}
+ .cold .main,.cold .gift,.cold .call,.cold .elev{padding:14px 20px}
+ .copy{margin-top:20px}
+}
+
+/* ===== V4 : anneau doré ===== */
+body{background-color:#060504;background-image:radial-gradient(60% 55% at 24% 30%,rgba(224,170,60,.11),transparent 70%)}
+.hero img{object-position:50% 0}
+.tags span{border-color:rgba(224,184,90,.28);color:#e9dfc6}
+@media(min-width:700px){.page{background:#070605;border-color:rgba(224,184,90,.16)}}
+@media(min-width:1000px){
+ .hero img{object-position:50% 0;
+  -webkit-mask-image:linear-gradient(90deg,#000 90%,transparent),linear-gradient(#000 74%,transparent);
+  mask-image:linear-gradient(90deg,#000 90%,transparent),linear-gradient(#000 74%,transparent)}
+}
+
+/* ===== V5 : scène 3D en arrière-plan ===== */
+html{background:#050403}
+body{background:none!important;display:block!important;min-height:100vh}
+body::before{z-index:0!important;opacity:.045!important}
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#050403;perspective:1100px}
+.plan{position:absolute;inset:0;will-change:transform}
+.fond{inset:-6%;background:url(/lien/img/hero-fond.jpg) 50% 30%/cover}
+.boite{position:absolute;top:0;left:50%;width:min(100vw,560px);aspect-ratio:1100/1375;transform:translateX(-50%);transform-style:preserve-3d;--w:min(100vw,560px)}
+.anneau{position:absolute;left:7.5%;top:3.2%;width:84.5%;aspect-ratio:1;border-radius:50%;border:calc(var(--w)*.0085) solid #ffdf8a;
+ box-shadow:0 0 12px 3px #ffb526,0 0 55px 10px rgba(255,165,20,.55),0 0 130px 30px rgba(255,150,10,.22),inset 0 0 14px 3px #ffb526,inset 0 0 90px 8px rgba(255,160,20,.3)}
+.mot{position:absolute;left:0;top:18%;width:100%;overflow:visible;filter:drop-shadow(0 18px 30px rgba(0,0,0,.65))}
+.mot text{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:420px}
+.sujet{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 34px rgba(0,0,0,.55));
+ -webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%)}
+.braises i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffd773;box-shadow:0 0 12px 4px rgba(255,180,40,.75);animation:braise 9s linear infinite}
+.braises i:nth-child(1){left:8%;top:62%}.braises i:nth-child(2){left:88%;top:48%;animation-delay:-2s;width:3px;height:3px}
+.braises i:nth-child(3){left:20%;top:30%;animation-delay:-4s;width:3px;height:3px}.braises i:nth-child(4){left:77%;top:74%;animation-delay:-6s}
+.braises i:nth-child(5){left:94%;top:22%;animation-delay:-3s;width:2px;height:2px}.braises i:nth-child(6){left:4%;top:16%;animation-delay:-7s;width:2px;height:2px}
+.braises i:nth-child(7){left:62%;top:88%;animation-delay:-5s;width:3px;height:3px}
+@keyframes braise{0%{transform:translate(0,40px);opacity:0}25%{opacity:.9}100%{transform:translate(22px,-120px);opacity:0}}
+.voile{position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(5,4,3,.72) 62%,#050403 96%);}
+.voile::after{content:"";position:absolute;inset:0;background:#050403;opacity:var(--s,0)}
+.page{position:relative;z-index:1;background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;overflow:visible!important}
+.call,.quote{background:rgba(8,7,6,.62)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.story{text-shadow:0 2px 14px #000}
+@media(max-width:999px){
+ .page{max-width:480px;margin:0 auto!important;padding:calc(min(100vw,560px)*.76) 20px 28px!important}
+ .corps{display:flex;flex-direction:column}.colg{display:contents}
+ .tags{order:1;justify-content:center;margin-top:0}.colg .in:has(.ico){order:2}.ico{margin-top:14px}
+ .cold{order:3;margin-top:16px}.story{order:4;text-align:center;margin-top:22px}.quote{order:5;margin-bottom:0}.copy{order:6}
+}
+@media(min-width:1000px){
+ .boite{--w:calc(min(100vh,960px)*.8);width:var(--w);top:auto;bottom:0;left:29vw}
+ .voile{background:linear-gradient(90deg,transparent 42%,rgba(5,4,3,.78) 66%,#050403),linear-gradient(transparent 72%,rgba(5,4,3,.9))}
+ .page{display:flex!important;align-items:center;justify-content:flex-end;min-height:100vh;max-width:none!important;width:100%;margin:0!important;padding:24px 6vw 24px 0!important}
+ .corps{width:min(480px,40vw);padding:0!important}
+}
+
+/* ===== V6 : texte qui flotte derrière le personnage ===== */
+.mot{filter:drop-shadow(0 14px 18px rgba(0,0,0,.65))}.mot text{font-size:230px!important}
+.mot.m1{top:4%;filter:drop-shadow(0 20px 20px rgba(0,0,0,.7)) drop-shadow(0 0 22px rgba(255,185,50,.45));animation:flotte 6s ease-in-out infinite}
+.mot.m2{top:24%;left:3%;width:94%;opacity:.8;animation:flotte 7.5s ease-in-out -2.5s infinite}
+.mot.m3{top:42%;opacity:.5;animation:flotte 9s ease-in-out -5s infinite}
+@keyframes flotte{0%,100%{transform:translate(-5px,-9px)}50%{transform:translate(6px,12px)}}
+.anneau{top:11%}
+.sujet{top:9%;filter:drop-shadow(0 -2px 2px rgba(255,205,110,.85)) drop-shadow(0 0 20px rgba(0,0,0,.85)) drop-shadow(0 26px 40px rgba(0,0,0,.8)) contrast(1.06) brightness(1.07);
+ -webkit-mask-image:linear-gradient(#000 68%,transparent 91%);mask-image:linear-gradient(#000 68%,transparent 91%)}
+@media(max-width:999px){.page{padding-top:calc(min(100vw,560px)*.82)!important}}
+@media(prefers-reduced-motion:reduce){.mot{animation:none!important}}
+
+/* ===== Version fixe : zoom à l'arrivée, puis immobile ===== */
+html{overflow-x:clip}
+.scene{animation:entree 1.6s cubic-bezier(.16,.8,.3,1) both}
+@keyframes entree{from{scale:1.09;opacity:0}}
+.mot{animation:mots .9s cubic-bezier(.2,.7,.2,1) both!important}
+.mot.m1{animation-delay:.45s!important}.mot.m2{animation-delay:.6s!important}.mot.m3{animation-delay:.75s!important}
+@keyframes mots{from{opacity:0;translate:0 18px}}
+.sujet{animation:sujet 1.6s cubic-bezier(.16,.8,.3,1) both}
+@keyframes sujet{from{translate:0 14px}}
+
+/* ===== V13 Studio ===== */
+html,.scene{background:#080604}
+.braises,.anneau,.mot{display:none!important}
+.scene{background:radial-gradient(60% 60% at 30% 20%,rgba(214,150,60,.16),transparent 70%),#080604!important}
+.fond{inset:-12%!important;background:url(/lien/img/studio.jpg) 50% 25%/cover!important;filter:blur(46px) brightness(.5) saturate(1.1)!important}
+.sujet{top:0!important;object-fit:cover;filter:none!important;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 6%,#000 66%,transparent 97%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 6%,#000 66%,transparent 97%);mask-composite:intersect}
+.voile{background:linear-gradient(transparent 42%,rgba(8,6,4,.74) 64%,#080604 96%)!important}
+.pcphoto{display:none}
+.nom{text-align:center}
+.nom b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:54px;line-height:1;letter-spacing:.01em;color:#f6e7bd;text-shadow:0 4px 24px rgba(0,0,0,.8)}
+.nom span{display:block;margin-top:6px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:#d9b25a}
+.story{color:#d8cfbd!important}
+@media(max-width:999px){
+ .page{padding-top:calc(min(100vw,560px)*.86)!important}
+ .nom{order:0;margin-bottom:16px}.colg .in:has(.ico){order:1}.ico{margin-top:0!important}
+ .cold{order:2}.story{order:3}.copy{order:4}
+}
+@media(min-width:700px) and (max-width:999px){.page{max-width:580px!important}}
+@media(max-width:380px){
+ .page{padding-left:14px!important;padding-right:14px!important}
+ .main,.gift,.call,.elev{padding:13px 14px!important;gap:11px!important}
+ .main b,.gift b,.call b,.elev b{font-size:15px!important}.main small,.gift small,.elev small{font-size:12px!important}
+ .main img,.gift .gi,.call .ci,.elev .ei{width:36px!important;height:36px!important;flex:0 0 36px!important}
+ .nom b{font-size:46px}
+}
+@media(min-width:1000px){
+ .fond,.boite{display:none!important}
+ .pcphoto{display:block;position:absolute;left:0;top:0;bottom:0;width:min(calc(100vh*.8),58vw);background:url(/lien/img/studio.jpg) 50% 18%/cover;
+  -webkit-mask-image:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 80%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 80%,transparent);mask-composite:intersect}
+ .voile{background:none!important}
+ .page{padding-right:7vw!important}
+ .corps{padding:30px 30px 22px!important;border-radius:26px;background:rgba(10,8,6,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(232,196,104,.12)}
+ .nom{text-align:left;margin-bottom:18px}.nom b{font-size:60px}
+ .colg .ico{margin-top:0!important}
+}
+
+@media(min-width:1000px){
+ .scene{background:url(/lien/img/studio-pc.jpg) 20% 40%/cover no-repeat #080604!important}
+ .pcphoto{display:none!important}
+ .voile{background:linear-gradient(90deg,transparent 50%,rgba(8,6,4,.4) 72%,rgba(8,6,4,.55))!important}
+}
+
+@media(max-width:999px){
+ .scene{background:url(/lien/img/studio-tel.jpg) 50% 0/cover no-repeat #080604!important}
+ .fond,.boite{display:none!important}
+ .voile{background:linear-gradient(transparent 45%,rgba(8,6,4,.55) 70%,rgba(8,6,4,.85))!important}
+ .page{padding-top:max(300px,46vh)!important}
+}
+
+/* ===== Style 2 - Editorial ===== */
+@media(min-width:1000px){
+ .scene{right:44%!important;background-position:0% 40%!important}
+ .voile{background:linear-gradient(90deg,transparent 80%,#0b0907)!important}
+ .page{padding:5vh 0 5vh 56vw!important;justify-content:center!important;align-items:safe center!important}
+ html,body{overflow-y:auto!important;height:auto!important}
+ .corps{background:none!important;border:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding:0 2vw!important;width:min(470px,38vw)!important}
+ .nom b{font-size:84px!important}
+}
+.elev,.main,.gift,.call{background:none!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;box-shadow:none!important;padding:18px 2px!important;margin-top:0!important}
+.elev{border-top:1px solid rgba(255,255,255,.12)!important;color:#f0d68e}
+.main{color:#e9dcff}.main small,.gift small{color:#a89e89!important}
+.elev::after{display:none}
 </style>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
-<main class="page"><div class="colg">
- <div class="top in"><img class="ava" src="/lien/img/profil.jpg" alt="Alex" width="104" height="104"><div><h1>Alex</h1><div class="hd">@onlyalex_off</div></div></div>
- <div class="tags in"><span>Business IA</span><span>Création de contenu</span><span>Voyage</span><span>Mentorat</span><span>Psychologie</span><span>Développement personnel</span></div>
- <div class="in"><nav class="ico" aria-label="Me suivre"><a class="ig" href="https://www.instagram.com/onlyalex_off" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3a6.8 6.8 0 1 0 0 13.6 6.8 6.8 0 0 0 0-13.6zm0 2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6zm7.1-3.4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z" fill-rule="evenodd"/></svg></i></a><a class="tt" href="https://www.tiktok.com/@onlyalex_off" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i><svg viewBox="0 0 24 24"><path fill="#25F4EE" transform="translate(-1,-1)" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/><path fill="#FE2C55" transform="translate(1,1)" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/><path fill="#fff" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/></svg></i></a><a class="yt" href="https://www.youtube.com/@alexia.academy" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M9.7 15.5v-7l6 3.5z"/></svg></i></a><a class="th" href="https://www.threads.com/@onlyalex_off" target="_blank" rel="noopener" aria-label="Threads" title="Threads"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M17.3 11.1l-.3-.1c-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.9 2l1.5 1.1c.6-1 1.6-1.2 2.4-1.2 1 0 1.7.3 2.1.9.3.4.5 1 .6 1.7-.8-.1-1.7-.2-2.6-.1-2.6.1-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.9.7 1.4-.1 2.5-.6 3.3-1.6.6-.8 1-1.7 1.1-3 .7.4 1.2 1 1.4 1.7.5 1.1.5 2.9-.9 4.3-1.2 1.2-2.7 1.8-5 1.8-2.5 0-4.4-.8-5.7-2.4C5.9 17 5.3 14.8 5.2 12c.1-2.8.7-5 1.9-6.5 1.3-1.6 3.2-2.4 5.7-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.8 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6-1.6-2.2-4-3.2-7.1-3.2C9.6 1.1 7.2 2.1 5.6 4.1 4.2 5.9 3.4 8.5 3.4 12s.8 6.1 2.2 7.9c1.6 2 4 3 7.1 3 2.8 0 4.7-.7 6.4-2.3 2.1-2.1 2-4.7 1.3-6.3-.5-1.2-1.5-2.1-2.8-2.7zm-4.8 4.5c-1.1.1-2.3-.4-2.3-1.5 0-.8.6-1.7 2.4-1.8h.6c.7 0 1.3.1 1.9.2-.2 2.7-1.5 3.1-2.6 3.1z"/></svg></i></a></nav></div>
- <p class="story in">Ex-électricien, longtemps perdu.<br>Gagne du temps, garde ton énergie, évite mes erreurs.</p>
- <p class="quote in">Soit tu maîtrises l'IA, <i>soit c'est elle qui te maîtrise.</i></p>
-</div><div class="cold"><p class="lab">Par où commencer</p>
- <a class="main in" href="https://alexia-academy.github.io/" data-go="" data-c="competences"><img src="/lien/img/logo.png" alt="ALEXIA"><span class="t"><b>Maîtrise une compétence IA</b><small>Découvre les compétences ALEXIA</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="gift in" href="https://alexia-academy.github.io/guides.html#gratuit" data-go="guides.html#gratuit" data-c="gratuit"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span><span class="t"><b>Commencer gratuitement</b><small>Mes guides offerts pour démarrer</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
- <a class="call in" href="https://alexia-academy.github.io/appel/" data-go="appel/" data-c="appel"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t"><b>Réserver un appel avec moi</b><small>Un projet, une idée ? 30 min ensemble · 9,99 €</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<div class="scene" aria-hidden="true">
+ <div class="plan fond" data-p="-16"></div>
+ <div class="boite">
+ </div>
+ <div class="pcphoto"></div>
+ <div class="voile"></div>
 </div>
- <p class="copy">© 2026 ALEXIA</p>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<main class="page"><h1 class="cache">Alex</h1><div class="corps"><div class="colg">
+ <div class="nom in"><b>Alex</b><span>Le vrai projet, c'est toi.</span></div>
+ <div class="in"><nav class="ico" aria-label="Me suivre"><a class="ig" href="https://www.instagram.com/onlyalex_off" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3a6.8 6.8 0 1 0 0 13.6 6.8 6.8 0 0 0 0-13.6zm0 2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6zm7.1-3.4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z" fill-rule="evenodd"/></svg></i></a><a class="tt" href="https://www.tiktok.com/@onlyalex_off" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i><svg viewBox="0 0 24 24"><path fill="#25F4EE" transform="translate(-1,-1)" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/><path fill="#FE2C55" transform="translate(1,1)" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/><path fill="#fff" d="M16.6 2c.3 2.4 1.7 4 4.1 4.2v2.9c-1.5.1-2.8-.4-4.1-1.2v5.6c0 6.4-6.9 8.4-9.7 3.8-1.8-3-.7-8.2 5.1-8.4v3c-.4.1-.9.2-1.3.3-1.3.4-2 1.2-1.8 2.6.4 2.8 5.4 3.6 5-1.8V2h2.7z"/></svg></i></a><a class="yt" href="https://www.youtube.com/@alexia.academy" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M9.7 15.5v-7l6 3.5z"/></svg></i></a><a class="th" href="https://www.threads.com/@onlyalex_off" target="_blank" rel="noopener" aria-label="Threads" title="Threads"><i><svg viewBox="0 0 24 24"><path fill="#fff" d="M17.3 11.1l-.3-.1c-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.9 2l1.5 1.1c.6-1 1.6-1.2 2.4-1.2 1 0 1.7.3 2.1.9.3.4.5 1 .6 1.7-.8-.1-1.7-.2-2.6-.1-2.6.1-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.9.7 1.4-.1 2.5-.6 3.3-1.6.6-.8 1-1.7 1.1-3 .7.4 1.2 1 1.4 1.7.5 1.1.5 2.9-.9 4.3-1.2 1.2-2.7 1.8-5 1.8-2.5 0-4.4-.8-5.7-2.4C5.9 17 5.3 14.8 5.2 12c.1-2.8.7-5 1.9-6.5 1.3-1.6 3.2-2.4 5.7-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.8 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6-1.6-2.2-4-3.2-7.1-3.2C9.6 1.1 7.2 2.1 5.6 4.1 4.2 5.9 3.4 8.5 3.4 12s.8 6.1 2.2 7.9c1.6 2 4 3 7.1 3 2.8 0 4.7-.7 6.4-2.3 2.1-2.1 2-4.7 1.3-6.3-.5-1.2-1.5-2.1-2.8-2.7zm-4.8 4.5c-1.1.1-2.3-.4-2.3-1.5 0-.8.6-1.7 2.4-1.8h.6c.7 0 1.3.1 1.9.2-.2 2.7-1.5 3.1-2.6 3.1z"/></svg></i></a></nav></div>
+ <p class="story in">J'étais ce gars-là, perdu dans la vie.<br>Gagne du temps, garde ton énergie, évite mes erreurs.</p>
+</div><div class="cold"><p class="lab">Par où commencer</p>
+ <a class="elev in" href="https://alexia-academy.github.io/mentorat/" data-go="mentorat/" data-c="mentorat"><span class="ei"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21 8 9l4-6 4 6z"/></svg></span><span class="t"><b>Élévation · Mentorat privé</b><small>Psychologie et mindset</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ <a class="main in" href="https://alexia-academy.github.io/" data-go="" data-c="competences"><img src="/lien/img/logo.png" alt="ALEXIA"><span class="t"><b>Maîtrise une compétence IA</b><small>Découvre les compétences ALEXIA</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="gift in" href="https://alexia-academy.github.io/guides.html#gratuit" data-go="guides.html#gratuit" data-c="gratuit"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span><span class="t"><b>Commencer gratuitement</b><small>Mes guides offerts pour démarrer</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ <a class="call in" href="https://alexia-academy.github.io/appel/" data-go="appel/" data-c="appel"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t"><b>Réserver un appel avec moi</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+ <p class="copy">© 2026 ALEXIA</p></div>
 </main>
 <script>
 /* d'où vient le visiteur : /instagram, /tiktok, /youtube, /threads (ou ?s= pour tester) */
@@ -156,6 +366,7 @@ document.querySelectorAll('[data-go]').forEach(function(a){var u=new URL(a.getAt
 u.searchParams.set('utm_source',src);u.searchParams.set('utm_medium','linktree');u.searchParams.set('utm_campaign',a.getAttribute('data-c')||'lien');a.href=u.toString();});
 })();
 </script>
+
 <script src="/lien/suivi.js" defer></script>
 </body>
 </html>

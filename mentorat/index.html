@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- securite ALEXIA v2 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://pcxwrktmspkeumwyqlji.supabase.co https://phqfpqzrpdfvpewkvqdh.supabase.co; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location=window.self.location}catch(e){}}</script>
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Élévation · Mentorat privé avec Alex</title>
+<link rel="canonical" href="https://alexia-academy.github.io/mentorat/">
+<meta name="description" content="Mentorat privé : psychologie, mindset, développement personnel. Prends rendez-vous avec Alex.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0907">
+<link rel="icon" href="/lien/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}a{color:inherit}
+body{font-family:'Space Grotesk',sans-serif;background:#070712;color:#f1f0ff;-webkit-font-smoothing:antialiased;min-height:100vh;
+ background-image:radial-gradient(70% 45% at 85% 0%,rgba(59,109,255,.20),transparent 70%),radial-gradient(60% 40% at 0% 30%,rgba(34,197,94,.10),transparent 70%)}
+.page{max-width:1040px;margin:0 auto;padding:22px 22px 48px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#9c9ab8;text-decoration:none}
+.grid{display:grid;gap:26px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}.left{position:sticky;top:22px}}
+.top{display:flex;align-items:center;gap:14px}
+.ava{width:68px;height:68px;border-radius:50%;object-fit:cover;padding:2px;background:linear-gradient(135deg,#22c55e,#3b6dff)}
+.ph{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#22c55e;color:#fff;box-shadow:0 10px 24px -10px rgba(34,197,94,.8);flex:none}
+.ph svg{width:24px;height:24px}
+h1{font-size:28px;line-height:1.12;letter-spacing:-.02em}
+.sub{margin-top:14px;font-size:16px;line-height:1.55;color:#d6d4ee}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.meta span{font-size:13px;color:#c9c6ea;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}
+.meta .prix{background:rgba(34,197,94,.14);border-color:rgba(34,197,94,.45);color:#b9f5cf;font-weight:700}
+.why{margin-top:18px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.why b{display:block;font-size:15px;margin-bottom:6px}.why p{font-size:14px;line-height:1.55;color:#c9c6ea}
+.steps{margin-top:18px;display:grid;gap:10px;counter-reset:s}
+.steps li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.45;color:#c9c6ea}
+.steps li::before{counter-increment:s;content:counter(s);flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:rgba(255,255,255,.07);color:#fff}
+.card{padding:20px;border-radius:22px;background:rgba(13,12,31,.75);border:1px solid rgba(255,255,255,.09);box-shadow:0 30px 60px -40px rgba(0,0,0,.8)}
+h2{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8d8aa8;margin:0 0 12px}
+h2.m{margin-top:24px}
+.calh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.calh b{font-size:18px;text-transform:capitalize}
+.nav{width:38px;height:38px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#fff;font:inherit;font-size:18px;cursor:pointer}
+.nav:disabled{opacity:.25;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .dn{text-align:center;font-size:11px;color:#77749a;text-transform:uppercase;letter-spacing:.06em;padding:4px 0}
+.cal button{aspect-ratio:1/1;max-height:58px;border-radius:12px;border:1px solid transparent;background:none;color:#5b5976;font:inherit;font-size:15px;cursor:default;position:relative}
+.cal button.ok{color:#f1f0ff;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1);cursor:pointer}
+.cal button.ok:hover{border-color:rgba(255,255,255,.35)}
+.cal button.ok::after{content:"";position:absolute;left:50%;bottom:6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#22c55e}
+.cal button.full{color:#77749a;background:rgba(255,255,255,.02);text-decoration:line-through;cursor:default}
+.cal button.on{background:linear-gradient(135deg,#22c55e,#16a34a);color:#04140a;font-weight:700;border-color:transparent}
+.cal button.on::after{background:#04140a}
+.leg{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:#77749a}.leg i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:6px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.slot{padding:12px 0;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#f1f0ff;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.slot:hover{border-color:rgba(255,255,255,.35)}
+.slot.on{background:#f1f0ff;color:#0b0a1a;border-color:#f1f0ff}
+.slot:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.tz{margin-top:8px;font-size:12px;color:#77749a}
+.empty{grid-column:1/-1;font-size:14px;color:#9c9ab8}
+form{display:none}form.on{display:block}
+label{display:block;font-size:13px;color:#b9b6d8;margin:14px 0 6px}
+input,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#fff;font:inherit;font-size:16px}
+input:focus,textarea:focus{outline:none;border-color:#22c55e}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;gap:0 12px}@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.ok2{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:13px;line-height:1.45;color:#a9a6c8}
+.ok2 input{width:18px;height:18px;flex:0 0 18px;margin-top:1px;accent-color:#22c55e}
+.ok2 a{color:#b9f5cf}
+.recap{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.3);font-size:14px;color:#d6f7e2}
+.recap .ph{width:36px;height:36px;border-radius:11px}.recap .ph svg{width:18px;height:18px}
+.recap b{display:block;font-size:15px;color:#fff}
+.go{width:100%;margin-top:18px;padding:16px;border:0;border-radius:16px;background:linear-gradient(100deg,#22c55e,#16a34a);color:#04140a;font:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 16px 34px -18px rgba(34,197,94,.9)}
+.go:disabled{opacity:.6;cursor:wait}
+.secure{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:10px;font-size:12px;color:#8d8aa8}
+.secure svg{width:14px;height:14px}
+.err{margin-top:12px;font-size:14px;color:#ff8a9a;min-height:1em}
+.done{display:none;max-width:520px;margin:50px auto 0;text-align:center}.done.on{display:block}
+.done .ck{width:68px;height:68px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:#22c55e}
+.done .ck svg{width:32px;height:32px}
+.done .ck.wait{background:rgba(255,255,255,.08)}
+.done h1{margin-top:18px}.done p{margin-top:10px;color:#d6d4ee;line-height:1.55}
+.done .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.done a,.done button{display:inline-block;padding:13px 20px;border-radius:14px;border:1px solid rgba(255,255,255,.15);background:none;color:#fff;font:inherit;font-size:15px;text-decoration:none;cursor:pointer}
+.done .pri{background:#22c55e;border-color:#22c55e;color:#04140a;font-weight:700}
+
+.topics{margin-top:18px}.topics b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8d8aa8;margin-bottom:10px}
+.topics div{display:flex;flex-wrap:wrap;gap:8px}.topics span{font-size:13px;padding:7px 12px;border-radius:99px;background:rgba(34,197,94,.10);border:1px solid rgba(34,197,94,.28);color:#c8f7da}
+
+body{background:#f5f4f0;color:#15141b;background-image:radial-gradient(60% 40% at 90% 0%,rgba(34,197,94,.12),transparent 70%),radial-gradient(50% 40% at 0% 20%,rgba(59,109,255,.08),transparent 70%)}
+.back{color:#6b6879}.sub{color:#4a4858}.ava{background:linear-gradient(135deg,#22c55e,#3b6dff)}
+.meta span{background:#fff;border-color:#e6e4ee;color:#4a4858}.meta .prix{background:#dcfce7;border-color:#86efac;color:#166534}
+.why{background:#fff;border-color:#ebe9f2;box-shadow:0 10px 30px -22px rgba(20,20,40,.35)}.why p{color:#4a4858}
+.steps li{color:#4a4858}.steps li::before{background:#ecebf3;color:#15141b}
+.topics b{color:#8a879c}.topics span{background:#fff;border-color:#e3e1ec;color:#15141b}
+.card{background:#fff;border-color:#ebe9f2;box-shadow:0 30px 60px -38px rgba(20,20,40,.35)}
+h2{color:#8a879c}.calh b{color:#15141b}
+.nav{background:#fff;border-color:#e3e1ec;color:#15141b}
+.cal .dn{color:#8a879c}.cal button{color:#c9c7d3}
+.cal button.ok{color:#15141b;background:#f4f3f8;border-color:#e8e6f0}.cal button.ok:hover{border-color:#15141b}
+.cal button.full{color:#b5b3c0;background:#faf9fc}
+.cal button.on{color:#fff;background:linear-gradient(135deg,#22c55e,#16a34a)}.cal button.on::after{background:#fff}
+.leg,.tz,.secure,.empty{color:#8a879c}
+.slot{color:#15141b;background:#f7f6fa;border-color:#e3e1ec}.slot:hover{border-color:#15141b}.slot.on{background:#15141b;color:#fff;border-color:#15141b}
+label{color:#5a586a}input,textarea{background:#fff;border-color:#dddbe6;color:#15141b}
+.recap{background:#ecfdf3;border-color:#bbf0cf;color:#166534}.recap b{color:#15141b}
+.ok2{color:#5a586a}.ok2 a{color:#15803d}
+.go{color:#fff}
+.done p{color:#4a4858}.done a,.done button{color:#15141b;border-color:#dddbe6}.done .pri{color:#fff}
+
+.sur.mt{margin-top:34px}
+.mots{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mots li{padding:9px 16px;border-radius:999px;border:1px solid rgba(212,170,80,.4);color:#f0d68e;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600}
+.histoire{list-style:none;display:grid;gap:14px;max-width:760px}
+.histoire li{padding:18px 20px;border-left:2px solid #d4aa50;background:linear-gradient(90deg,rgba(212,170,80,.08),transparent);font-size:15px;line-height:1.55;color:#cfc6b2}
+.histoire b{display:block;font-family:'Cormorant Garamond',serif;font-size:22px;color:#f6e7bd;margin-bottom:2px}
+.pas{list-style:none;display:grid;gap:10px;max-width:760px}
+.pas li{position:relative;padding:14px 18px 14px 46px;border-radius:14px;background:#12100c;border:1px solid rgba(255,255,255,.07);font-size:15px;color:#bdb39d}
+.pas li::before{content:"×";position:absolute;left:18px;top:11px;font-size:20px;color:#9a8a68}
+
+body{background:#0a0907;color:#f3ecdc;background-image:radial-gradient(60% 45% at 80% 0%,rgba(212,170,80,.16),transparent 70%),radial-gradient(45% 35% at 0% 40%,rgba(212,170,80,.07),transparent 70%)}
+.back{color:#9d9076}.ph{display:none}
+.ava{width:84px;height:84px;background:linear-gradient(135deg,#fff0bd,#b8913a)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:58px;line-height:1;letter-spacing:.01em;margin-top:22px!important;color:#f6e7bd}
+.kick{margin-top:6px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#d4aa50}
+.sub{color:#cfc6b2;max-width:420px}
+html{scroll-behavior:smooth}
+.faits{list-style:none;margin-top:24px;border-top:1px solid rgba(212,170,80,.22)}
+.faits li{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(212,170,80,.22)}
+.faits b{flex:0 0 128px;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:#f6e7bd}
+.faits span{font-size:14px;color:#bdb39d}
+.note{margin-top:20px;font-size:14px;line-height:1.6;color:#a89e89}.note strong{display:block;color:#e8cd85;font-weight:600}
+.suite section{margin-top:72px}
+.sur{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:#d4aa50}
+.suite h3{font-family:'Cormorant Garamond',serif;font-size:34px;line-height:1.15;font-weight:600;color:#f6e7bd;margin:8px 0 22px}
+.qui,.recu{list-style:none;display:grid;gap:12px}
+@media(min-width:720px){.qui{grid-template-columns:1fr 1fr}}
+.qui li{padding:16px 18px;border-radius:14px;background:#12100c;border:1px solid rgba(212,170,80,.18);font-size:15px;line-height:1.45;color:#d9d0bc}
+.dom{display:grid;gap:14px}@media(min-width:620px){.dom{grid-template-columns:1fr 1fr}}@media(min-width:940px){.dom{grid-template-columns:repeat(3,1fr)}}
+.dom article{padding:22px;border-radius:18px;background:linear-gradient(160deg,#17130c,#0f0d09);border:1px solid rgba(212,170,80,.22)}
+.dom i{font-style:normal;font-size:12px;letter-spacing:.14em;color:#d4aa50}
+.dom h4{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;margin:6px 0 12px;color:#f3ecdc}
+.dom ul{list-style:none;display:grid;gap:8px}.dom li,.recu li{position:relative;padding-left:18px;font-size:14px;line-height:1.45;color:#bdb39d}
+.dom li::before,.recu li::before{content:"";position:absolute;left:0;top:.52em;width:6px;height:6px;transform:rotate(45deg);background:#d4aa50}
+.recu li{font-size:15px}
+.duo{display:grid;gap:56px}@media(min-width:860px){.duo{grid-template-columns:1fr 1fr}}
+.parcours{list-style:none;counter-reset:e;display:grid;gap:16px}
+.parcours li{counter-increment:e;position:relative;padding-left:52px;font-size:14px;line-height:1.5;color:#a89e89;min-height:38px}
+.parcours li::before{content:counter(e);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(212,170,80,.5);color:#e8cd85;font-weight:600}
+.parcours b{display:block;font-size:15px;color:#f3ecdc}
+.moi{text-align:center}.moi blockquote{max-width:760px;margin:18px auto 0;font-family:'Cormorant Garamond',serif;font-size:29px;line-height:1.35;color:#f3ecdc}
+.faq{display:grid;gap:10px;max-width:760px}
+.faq details{border-radius:14px;background:#12100c;border:1px solid rgba(212,170,80,.18);padding:0 18px}
+.faq summary{cursor:pointer;padding:16px 0;font-size:15px;font-weight:600}.faq summary::marker{color:#d4aa50}
+.faq p{padding:0 0 16px;font-size:14px;line-height:1.6;color:#a89e89}
+.fin{text-align:center;padding:42px 20px;border-radius:22px;border:1px solid rgba(212,170,80,.3);background:radial-gradient(70% 90% at 50% 0%,rgba(212,170,80,.14),transparent),#100e0a}
+.fin h3{margin:0 0 20px}
+.fin a{display:inline-block;padding:15px 30px;border-radius:14px;text-decoration:none;font-weight:700;color:#201704;background:linear-gradient(100deg,#fbe9ae,#d4aa50 55%,#b08a30)}
+.card{background:#12100c;border-color:rgba(212,170,80,.28);border-radius:18px;box-shadow:0 40px 80px -45px rgba(212,170,80,.35)}
+h2{color:#d4aa50}.calh b{color:#f3ecdc}
+.nav{background:transparent;border-color:rgba(212,170,80,.3);color:#f3ecdc}
+.cal .dn{color:#8a7f68}.cal button{color:#4d4739}
+.cal button.ok{color:#f3ecdc;background:#1b1811;border-color:#2e2819}.cal button.ok:hover{border-color:#d4aa50}
+.cal button.ok::after{background:#d4aa50}.leg i{background:#d4aa50}
+.cal button.full{color:#6a624f;background:transparent}
+.cal button.on{color:#201704;background:linear-gradient(135deg,#fbe9ae,#c79d3f)}.cal button.on::after{background:#201704}
+.leg,.tz,.secure,.empty{color:#8a7f68}
+.slot{color:#f3ecdc;background:#1b1811;border-color:#2e2819}.slot:hover{border-color:#d4aa50}.slot.on{background:#e8cd85;color:#201704;border-color:#e8cd85}
+label{color:#bdb39d}input,textarea{background:#1b1811;border-color:#342d1c;color:#f3ecdc}input:focus,textarea:focus{border-color:#d4aa50}
+.recap{background:rgba(212,170,80,.09);border-color:rgba(212,170,80,.35);color:#cfc6b2}.recap b{color:#f6e7bd}
+.ok2{color:#a89e89}.ok2 a{color:#e8cd85}.ok2 input{accent-color:#d4aa50}
+.go{color:#201704;background:linear-gradient(100deg,#fbe9ae,#d4aa50 55%,#b08a30);box-shadow:0 16px 34px -18px rgba(212,170,80,.9)}
+.done .ck{background:linear-gradient(135deg,#fbe9ae,#b08a30)}.done p{color:#cfc6b2}.done a,.done button{color:#f3ecdc;border-color:rgba(212,170,80,.4)}
+
+/* ===== V2 : grain fin et halo doré qui change de côté d'une section à l'autre ===== */
+html,body{overflow-x:clip}
+body{background:#090807;background-image:radial-gradient(900px 620px at 82% 40px,rgba(212,170,80,.17),transparent 70%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.05;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.suite section{position:relative;isolation:isolate}
+.suite section:not(.fin)::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:900px;height:640px;top:50%;transform:translateY(-50%);
+ background:radial-gradient(closest-side,rgba(212,170,80,.13),transparent)}
+.suite section:nth-child(odd):not(.fin)::before{left:-470px}
+.suite section:nth-child(even):not(.fin)::before{right:-470px}
+.suite section+section:not(.fin){padding-top:60px;margin-top:60px}
+.suite section+section:not(.fin)::after{content:"";position:absolute;top:0;left:50%;width:min(420px,70%);height:1px;transform:translateX(-50%);
+ background:linear-gradient(90deg,transparent,rgba(212,170,80,.45),transparent)}
+.dom article{background:linear-gradient(160deg,rgba(34,28,17,.82),rgba(14,12,9,.82));box-shadow:inset 0 1px 0 rgba(255,232,170,.08)}
+.card{background:linear-gradient(170deg,#16130d,#0f0d0a)}
+
+/* ===== Studio : même photo que le lien en bio ===== */
+.ava{object-position:50% 14%}
+@media(max-width:899px){.ava{display:none!important}}
+@media(min-width:900px){.photo-fond{display:none}}
+.photo-fond{position:absolute;top:0;right:0;width:min(52vw,720px);height:min(100vh,900px);z-index:-1;pointer-events:none;
+ background:url(/lien/img/studio.jpg) 50% 15%/cover;opacity:.5;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(#000 45%,transparent);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(#000 45%,transparent);mask-composite:intersect}
+body{position:relative}
+@media(max-width:899px){.photo-fond{width:100%;height:520px;opacity:.28}}
+</style>
+</head>
+<body>
+<div class="photo-fond" aria-hidden="true"></div>
+<main class="page">
+ <div id="flow">
+  <a class="back" href="/lien/">&larr; Retour</a>
+  <div class="grid">
+   <section class="left">
+    <div class="top"><img class="ava" src="/lien/img/studio.jpg" alt="Alex" width="68" height="68"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div></div>
+    <h1 style="margin-top:16px">Élévation</h1>
+    <p class="kick">Mentorat privé</p>
+    <p class="sub">Travailler sur toi avant tout le reste : te comprendre, te renforcer et avancer avec une direction claire.</p>
+    <ul class="faits"><li><b>5 places</b><span>pas une de plus</span></li><li><b>Chaque jour</b><span>un suivi personnel</span></li><li><b>Sur mesure</b><span>selon ta situation et ta façon de fonctionner</span></li></ul>
+    <p class="note"><strong>Premier rendez-vous : 30 min à 9,99 €.</strong> Ce petit montant me permet de garder mon temps pour les personnes vraiment décidées à avancer, et de bien répondre à chacune. Ensuite je te fais une proposition personnelle, libre à toi de l'accepter.</p>
+   </section>
+   <section class="card" id="rdv">
+    <h2>Prendre rendez-vous</h2>
+    <div class="calh"><button class="nav" id="prev" type="button" aria-label="Mois précédent">&lsaquo;</button><b id="mois"></b><button class="nav" id="next" type="button" aria-label="Mois suivant">&rsaquo;</button></div>
+    <div class="cal" id="cal"></div>
+    <div class="leg"><span><i></i>Jour avec des créneaux libres</span><span>Lun-ven 14 h - 20 h · Dimanche 20 h - 22 h</span></div>
+    <h2 class="m" id="hj">Horaire</h2>
+    <div class="slots" id="slots"></div>
+    <p class="tz">Heures de Paris / Andorre.</p>
+    <form id="f" novalidate>
+     <h2 class="m">Tes coordonnées</h2>
+     <div class="recap"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><b id="recap"></b>Premier rendez-vous · 30 min · 9,99 €</div></div>
+     <div class="two"><div><label for="prenom">Prénom</label><input id="prenom" autocomplete="given-name" maxlength="60" required></div>
+     <div><label for="tel">Numéro de téléphone</label><input id="tel" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" required></div></div>
+     <label for="insta">Ton Instagram (facultatif)</label><input id="insta" maxlength="40" placeholder="@toncompte">
+     <label for="sujet">Où tu en es, et qu'est-ce que tu veux améliorer ?</label><textarea id="sujet" maxlength="580" placeholder="Ma situation aujourd'hui, ce qui me bloque, ce que je veux..."></textarea>
+     <label class="ok2"><input type="checkbox" id="rgpd" required><span>J'accepte que mes infos (téléphone, adresse IP, pays) servent uniquement à organiser cet appel et à éviter les abus. <a href="/confidentialite.html" target="_blank" rel="noopener">En savoir plus</a></span></label>
+     <button class="go" id="go" type="submit">Continuer vers le paiement · 9,99 €</button>
+     <p class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Paiement sécurisé par Stripe. Ton créneau est gardé 30 minutes le temps de payer.</p>
+     <p class="err" id="err" role="alert"></p>
+    </form>
+   </section>
+  </div>
+<div class="suite"><section><p class="sur">Pour qui</p><h3>Tu te reconnais ?</h3><ul class="qui"><li>Tu te sens perdu et tu ne sais pas par où commencer</li><li>Ton quotidien au travail ne te ressemble plus</li><li>Tu commences beaucoup de choses sans les tenir</li><li>Tu as un projet, mais tu doutes de toi</li></ul><p class="sur mt">Ce qu'on travaille</p><ul class="mots"><li>Psychologie</li><li>Confiance en soi</li><li>Mindset</li><li>Discipline</li><li>Relations</li><li>Direction</li></ul></section><section><p class="sur">Le parcours</p><h3>Comment ça se passe</h3><ol class="parcours"><li><b>Rendez-vous</b>30 minutes pour faire le point sur ta situation</li><li><b>Proposition</b>Une formule construite pour toi</li><li><b>Suivi chaque jour</b>Un échange par message, un point complet chaque semaine, des exercices concrets</li><li><b>Bilan</b>On mesure le chemin parcouru et la suite</li></ol></section><section><p class="sur">Mon histoire</p><h3>J'étais ce gars-là</h3><ol class="histoire"><li><b>Avant</b>Électricien, une routine, et l'impression de passer à côté de ma vie.</li><li><b>Le déclic</b>J'ai compris qu'il fallait travailler sur moi avant de chercher un nouveau projet : mon mental, mes habitudes, mon entourage.</li><li><b>Aujourd'hui</b>Je construis mes projets à mon rythme, et je transmets ce que ce chemin m'a appris.</li></ol></section><section><p class="sur">Soyons clairs</p><h3>Ce n'est pas pour toi si…</h3><ul class="pas"><li>Tu cherches une solution magique, sans effort</li><li>Tu n'es pas prêt à t'impliquer chaque jour</li><li>Tu attends que quelqu'un décide à ta place</li></ul></section><section><p class="sur">Questions</p><h3>Avant de réserver</h3><div class="faq"><details><summary>Pourquoi le premier rendez-vous est-il payant ?</summary><p>Avec 5 places seulement, je veux consacrer mon temps aux personnes vraiment intéressées. Ces 9,99 € servent à ça : savoir que tu es décidé, et pouvoir répondre sérieusement à chacun.</p></details><details><summary>Combien coûte l'accompagnement ?</summary><p>Le tarif dépend de la formule qu'on construit ensemble pendant le rendez-vous, et tu le connais avant de t'engager.</p></details><details><summary>Est-ce une thérapie ?</summary><p>Non. Je ne suis ni psychologue ni médecin : c'est du mentorat et du partage d'expérience. En cas de grande détresse, parle à un professionnel (en France, le 3114).</p></details><details><summary>Ce que je te dis reste-t-il privé ?</summary><p>Oui. Ce que tu partages reste entre nous.</p></details></div></section><section class="fin"><h3>Prêt à commencer ?</h3><a href="#rdv">Choisir mon créneau</a></section></div>
+ </div>
+ <div class="done" id="done">
+  <div class="ck" id="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h1 id="doneT">C'est réservé</h1>
+  <p id="doneTxt"></p>
+  <div class="btns" id="doneB"><a href="/lien/">Retour</a></div>
+ </div>
+</main>
+<script>
+(function(){
+var SUPA='https://pcxwrktmspkeumwyqlji.supabase.co',KEY='sb_publishable_7x5l6JvUSfXUVvgmrz4G5A_YdZMUfRn',PAY='https://phqfpqzrpdfvpewkvqdh.supabase.co/functions/v1/appel-paiement',TZ='Europe/Andorra',NJ=60;
+var JL=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+var Q=new URLSearchParams(location.search),src=Q.get('utm_source')||Q.get('s')||'direct';
+var pris={},selKey=null,sel=null,$=function(i){return document.getElementById(i)};
+function pad(n){return (n<10?'0':'')+n}
+function partsAt(ms){var f=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms)),o={};f.forEach(function(p){o[p.type]=+p.value});return o}
+function utcOf(y,m,d,h,mi){var g=Date.UTC(y,m-1,d,h,mi);for(var i=0;i<2;i++){var p=partsAt(g),seen=Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute);g+=Date.UTC(y,m-1,d,h,mi)-seen}return g}
+function hoursFor(dow){var a=[];if(dow>=1&&dow<=5){for(var h=14;h<20;h++){a.push([h,0],[h,30])}}else if(dow===0){a.push([20,0],[20,30],[21,0],[21,30])}return a}
+var T=partsAt(Date.now()),DAYS={},FIRST=null,LAST=null;
+for(var i=1;i<=NJ;i++){var d=new Date(Date.UTC(T.year,T.month-1,T.day+i)),dow=d.getUTCDay();if(hoursFor(dow).length){var k=d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate());DAYS[k]={y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate(),dow:dow};if(!FIRST)FIRST=k;LAST=k}}
+var vm=+FIRST.slice(5,7),vy=+FIRST.slice(0,4);
+function slotsOf(x){return hoursFor(x.dow).map(function(h){return {h:h,ms:utcOf(x.y,x.m,x.d,h[0],h[1])}})}
+function libres(x){return slotsOf(x).filter(function(s){return !pris[s.ms]}).length}
+function label(ms){var p=partsAt(ms),dow=new Date(Date.UTC(p.year,p.month-1,p.day)).getUTCDay();return JL[dow]+' '+p.day+' '+MOIS[p.month-1]+' à '+p.hour+' h '+pad(p.minute)}
+function drawCal(){$('mois').textContent=MOIS[vm-1]+' '+vy;
+ var first=new Date(Date.UTC(vy,vm-1,1)),nb=new Date(Date.UTC(vy,vm,0)).getUTCDate(),off=(first.getUTCDay()+6)%7,h='';
+ ['lun','mar','mer','jeu','ven','sam','dim'].forEach(function(n){h+='<div class="dn">'+n+'</div>'});
+ for(var i=0;i<off;i++)h+='<span></span>';
+ for(var dd=1;dd<=nb;dd++){var k=vy+'-'+pad(vm)+'-'+pad(dd),x=DAYS[k],c='',dis=' disabled';
+  if(x){if(libres(x)){c='ok';dis=''}else c='full'}if(k===selKey)c+=' on';
+  h+='<button type="button" class="'+c+'" data-k="'+k+'"'+dis+' aria-label="'+dd+' '+MOIS[vm-1]+'">'+dd+'</button>'}
+ $('cal').innerHTML=h;
+ $('prev').disabled=(vy*12+vm)<=(+FIRST.slice(0,4)*12+ +FIRST.slice(5,7));
+ $('next').disabled=(vy*12+vm)>=(+LAST.slice(0,4)*12+ +LAST.slice(5,7))}
+function drawSlots(){if(!selKey){$('slots').innerHTML='<p class="empty">Choisis d\'abord un jour dans le calendrier.</p>';$('hj').textContent="Horaire";return}
+ var x=DAYS[selKey];$('hj').textContent='Horaire · '+JL[x.dow]+' '+x.d+' '+MOIS[x.m-1];
+ $('slots').innerHTML=slotsOf(x).map(function(s){var busy=!!pris[s.ms];return '<button type="button" class="slot'+(sel===s.ms?' on':'')+'" data-ms="'+s.ms+'"'+(busy?' disabled aria-label="déjà pris"':'')+'>'+s.h[0]+':'+pad(s.h[1])+'</button>'}).join('')}
+function pick(){$('f').classList.toggle('on',!!sel);if(sel)$('recap').textContent=label(sel).replace(/^./,function(c){return c.toUpperCase()})}
+$('prev').onclick=function(){vm--;if(vm<1){vm=12;vy--}drawCal()};
+$('next').onclick=function(){vm++;if(vm>12){vm=1;vy++}drawCal()};
+$('cal').addEventListener('click',function(e){var b=e.target.closest('button.ok');if(!b)return;selKey=b.dataset.k;sel=null;drawCal();drawSlots();pick();if(innerWidth<900)$('hj').scrollIntoView({behavior:'smooth',block:'start'})});
+$('slots').addEventListener('click',function(e){var b=e.target.closest('.slot');if(!b||b.disabled)return;sel=+b.dataset.ms;drawSlots();pick();$('f').scrollIntoView({behavior:'smooth',block:'start'})});
+function rpc(n,body){return fetch(SUPA+'/rest/v1/rpc/'+n,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){return r.json()})}
+function pay(body){return fetch(PAY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()})}
+function loadPris(){return rpc('lf_appel_pris').then(function(a){pris={};(a||[]).forEach(function(s){pris[Date.parse(s)]=1});drawCal();drawSlots()}).catch(function(){})}
+var MSG={prenom:'Indique ton prénom.',telephone:'Ton numéro de téléphone semble incomplet.',creneau:'Ce créneau n\'est plus disponible, choisis-en un autre.',pris:'Quelqu\'un vient de prendre ce créneau, choisis-en un autre.',limite:'Tu as déjà fait plusieurs demandes aujourd\'hui. Réessaie demain.',stripe:'Le paiement ne s\'ouvre pas, réessaie dans un instant.',expire:'Le délai de 30 minutes est passé : choisis à nouveau ton créneau.'};
+function store(o){try{sessionStorage.setItem('lf_mentorat',JSON.stringify(o))}catch(e){}}
+function stored(){try{return JSON.parse(sessionStorage.getItem('lf_mentorat')||'null')}catch(e){return null}}
+function fin(ok,titre,txt,btns){$('flow').style.display='none';$('done').classList.add('on');$('ck').className='ck'+(ok?'':' wait');$('doneT').textContent=titre;$('doneTxt').textContent=txt;$('doneB').innerHTML=btns||'<a href="/lien/">Retour</a>';scrollTo(0,0)}
+function versPaiement(o,err){return pay({action:'creer',id:o.id,jeton:o.jeton,retour:'mentorat'}).then(function(r){if(r&&r.url){location.href=r.url;return true}
+ if(err)err.textContent=MSG[r&&r.err]||MSG.stripe;else fin(false,'Paiement impossible',MSG[r&&r.err]||MSG.stripe,'<a class="pri" href="/mentorat/">Choisir un créneau</a>');return false})}
+$('f').addEventListener('submit',function(e){e.preventDefault();var err=$('err');err.textContent='';
+ var pr=$('prenom').value.trim(),tel=$('tel').value.trim();
+ if(pr.length<2){err.textContent=MSG.prenom;return}if(tel.replace(/\D/g,'').length<8){err.textContent=MSG.telephone;return}
+ if(!$('rgpd').checked){err.textContent='Coche la case pour accepter.';return}
+ if(location.protocol==='file:'){err.textContent='Aperçu : ici s\'ouvrira le paiement Stripe de 9,99 €.';return}
+ $('go').disabled=true;$('go').textContent='Ouverture du paiement...';
+ rpc('lf_appel_demander',{creneau:new Date(sel).toISOString(),prenom:pr,telephone:tel,instagram:$('insta').value.trim(),sujet:'MENTORAT · '+$('sujet').value.trim(),source:src,fuseau:(Intl.DateTimeFormat().resolvedOptions().timeZone||'')})
+ .then(function(r){if(r&&r.ok&&r.id){var o={id:r.id,jeton:r.jeton,quand:label(sel),prenom:pr,tel:tel};store(o);return versPaiement(o,err)}
+  err.textContent=MSG[r&&r.err]||'Petit souci, réessaie dans un instant.';if(r&&(r.err==='pris'||r.err==='creneau')){sel=null;pick();loadPris()}return false})
+ .catch(function(){err.textContent='Pas de connexion, réessaie dans un instant.';return false})
+ .then(function(parti){if(!parti){$('go').disabled=false;$('go').textContent='Continuer vers le paiement · 9,99 €'}})});
+window.lfReprendre=function(){var o=stored();if(o)versPaiement(o,null)};
+var sid=Q.get('paye'),o=stored();
+if(sid){fin(false,'Vérification du paiement...','Un instant, je confirme ta réservation.');
+ var essai=0,verif=function(){pay({action:'verifier',session:sid}).then(function(r){
+  if(r&&r.paye){var q=r.creneau?label(Date.parse(r.creneau)):(o&&o.quand)||'';
+   fin(true,'C\'est réservé et payé',(r.conflit?'Paiement reçu. Ce créneau venait d\'être pris : je te contacte très vite pour en fixer un autre.':'Merci '+(r.prenom||(o&&o.prenom)||'')+' ! Je t\'appelle le '+q+(o&&o.tel?' au '+o.tel:'')+'. Ton reçu de paiement arrive par e-mail.'));try{sessionStorage.removeItem('lf_mentorat')}catch(e){}return}
+  if(++essai<4){setTimeout(verif,2500);return}
+  fin(false,'Paiement pas encore confirmé','Si tu as bien payé, pas d\'inquiétude : je vérifie chaque paiement et ta réservation sera confirmée. Sinon, tu peux reprendre le paiement.',(o?'<button class="pri" onclick="lfReprendre()">Reprendre le paiement</button>':'')+'<a href="/mentorat/">Choisir un créneau</a>')
+ }).catch(function(){if(++essai<4)setTimeout(verif,2500);else fin(false,'Connexion perdue','Recharge la page pour confirmer ta réservation.','<a class="pri" href="">Recharger</a>')})};verif();
+}else if(Q.get('annule')){
+ fin(false,'Paiement annulé',o?'Ton créneau du '+o.quand+' est encore gardé quelques minutes. Tu peux reprendre le paiement ou choisir un autre créneau.':'Tu peux choisir un autre créneau.',(o?'<button class="pri" onclick="lfReprendre()">Reprendre le paiement</button>':'')+'<a href="/mentorat/">Choisir un autre créneau</a>');
+}
+drawCal();drawSlots();loadPris();
+})();
+</script>
+</body>
+</html>
