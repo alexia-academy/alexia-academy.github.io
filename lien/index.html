@@ -8,8 +8,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location=window.self.location}catch(e){}}</script>
 
-<link rel="preload" as="image" href="/lien/img/studio-tel.jpg" media="(max-width:999px)">
-<link rel="preload" as="image" href="/lien/img/studio-pc.jpg" media="(min-width:1000px)">
+<link rel="preload" as="image" href="/lien/img/studio-tel.webp" media="(max-width:999px)">
+<link rel="preload" as="image" href="/lien/img/studio-pc.webp" media="(min-width:1000px)">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alex · Le vrai projet, c'est toi</title>
@@ -215,7 +215,7 @@ body::before{z-index:0!important;opacity:.045!important}
 .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .scene{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#050403;perspective:1100px}
 .plan{position:absolute;inset:0;will-change:transform}
-.fond{inset:-6%;background:url(/lien/img/hero-fond.jpg) 50% 30%/cover}
+.fond{inset:-6%;background:url(/lien/img/hero-fond.webp) 50% 30%/cover}
 .boite{position:absolute;top:0;left:50%;width:min(100vw,560px);aspect-ratio:1100/1375;transform:translateX(-50%);transform-style:preserve-3d;--w:min(100vw,560px)}
 .anneau{position:absolute;left:7.5%;top:3.2%;width:84.5%;aspect-ratio:1;border-radius:50%;border:calc(var(--w)*.0085) solid #ffdf8a;
  box-shadow:0 0 12px 3px #ffb526,0 0 55px 10px rgba(255,165,20,.55),0 0 130px 30px rgba(255,150,10,.22),inset 0 0 14px 3px #ffb526,inset 0 0 90px 8px rgba(255,160,20,.3)}
@@ -273,7 +273,7 @@ html{overflow-x:clip}
 html,.scene{background:#080604}
 .braises,.anneau,.mot{display:none!important}
 .scene{background:radial-gradient(60% 60% at 30% 20%,rgba(214,150,60,.16),transparent 70%),#080604!important}
-.fond{inset:-12%!important;background:url(/lien/img/studio.jpg) 50% 25%/cover!important;filter:blur(46px) brightness(.5) saturate(1.1)!important}
+.fond{inset:-12%!important;background:url(/lien/img/studio.webp) 50% 25%/cover!important;filter:blur(46px) brightness(.5) saturate(1.1)!important}
 .sujet{top:0!important;object-fit:cover;filter:none!important;
  -webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 6%,#000 66%,transparent 97%);-webkit-mask-composite:source-in;
  mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 6%,#000 66%,transparent 97%);mask-composite:intersect}
@@ -298,7 +298,7 @@ html,.scene{background:#080604}
 }
 @media(min-width:1000px){
  .fond,.boite{display:none!important}
- .pcphoto{display:block;position:absolute;left:0;top:0;bottom:0;width:min(calc(100vh*.8),58vw);background:url(/lien/img/studio.jpg) 50% 18%/cover;
+ .pcphoto{display:block;position:absolute;left:0;top:0;bottom:0;width:min(calc(100vh*.8),58vw);background:url(/lien/img/studio.webp) 50% 18%/cover;
   -webkit-mask-image:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 80%,transparent);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 80%,transparent);mask-composite:intersect}
  .voile{background:none!important}
@@ -309,13 +309,13 @@ html,.scene{background:#080604}
 }
 
 @media(min-width:1000px){
- .scene{background:url(/lien/img/studio-pc.jpg) 20% 40%/cover no-repeat #080604!important}
+ .scene{background:url(/lien/img/studio-pc.webp) 20% 40%/cover no-repeat #080604!important}
  .pcphoto{display:none!important}
  .voile{background:linear-gradient(90deg,transparent 50%,rgba(8,6,4,.4) 72%,rgba(8,6,4,.55))!important}
 }
 
 @media(max-width:999px){
- .scene{background:url(/lien/img/studio-tel.jpg) 50% 0/cover no-repeat #080604!important}
+ .scene{background:url(/lien/img/studio-tel.webp) 50% 0/cover no-repeat #080604!important}
  .fond,.boite{display:none!important}
  .voile{background:linear-gradient(transparent 45%,rgba(8,6,4,.55) 70%,rgba(8,6,4,.85))!important}
  .page{padding-top:max(300px,46vh)!important}
@@ -337,6 +337,7 @@ html,.scene{background:#080604}
 </style>
 <!-- fraicheur -->
 <script>(function(){var V='20261204045213';fetch('/lien/version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.v||j.v===V)return;var k='lf_frais_'+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){return}var u=new URL(location.href);u.searchParams.set('v',j.v);location.replace(u.toString())}).catch(function(){})})()</script>
+<script src="/erreurs.js" defer></script>
 </head>
 <body>
 <div class="scene" aria-hidden="true">
@@ -353,7 +354,7 @@ html,.scene{background:#080604}
  <p class="story in">J'étais ce gars-là, perdu dans la vie.<br>Gagne du temps, garde ton énergie, évite mes erreurs.</p>
 </div><div class="cold"><p class="lab">Par où commencer</p>
  <a class="elev in" href="https://alexia-academy.github.io/mentorat/" data-go="mentorat/" data-c="mentorat"><span class="ei"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21 8 9l4-6 4 6z"/></svg></span><span class="t"><b>Élévation · Mentorat privé</b><small>Psychologie et mindset</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
- <a class="main in" href="https://alexia-academy.github.io/" data-go="" data-c="competences"><img src="/lien/img/logo.png" alt="ALEXIA"><span class="t"><b>Maîtrise une compétence IA</b><small>Découvre les compétences ALEXIA</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="gift in" href="https://alexia-academy.github.io/guides.html#gratuit" data-go="guides.html#gratuit" data-c="gratuit"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span><span class="t"><b>Commencer gratuitement</b><small>Mes guides offerts pour démarrer</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ <a class="main in" href="https://alexia-academy.github.io/" data-go="" data-c="competences"><img src="/lien/img/logo-96.webp" alt="ALEXIA"><span class="t"><b>Maîtrise une compétence IA</b><small>Découvre les compétences ALEXIA</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="gift in" href="https://alexia-academy.github.io/guides.html#gratuit" data-go="guides.html#gratuit" data-c="gratuit"><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span><span class="t"><b>Commencer gratuitement</b><small>Mes guides offerts pour démarrer</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
  <a class="call in" href="https://alexia-academy.github.io/appel/" data-go="appel/" data-c="appel"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t"><b>Réserver un appel avec moi</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
  <p class="copy">© 2026 ALEXIA</p></div>

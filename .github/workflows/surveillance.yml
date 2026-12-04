@@ -14,7 +14,7 @@ jobs:
           KEY="sb_publishable_W-z46a0Mhkojf2X8YkTJ8A_QJNKWmHA"
           SITE="https://alexia-academy.github.io"
           ERR=0
-          for p in "" espace cgv mentions-legales confidentialite pourquoi-ia; do
+          for p in "" espace cgv mentions-legales confidentialite pourquoi-ia guides lien/ instagram/ tiktok/ youtube/ threads/ appel/ mentorat/ erreurs.js lien/suivi.js; do
             c=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$SITE/$p")
             echo "page /$p -> $c"; [ "$c" = "200" ] || { echo "::error::Page /$p en panne ($c)"; ERR=1; }
           done
